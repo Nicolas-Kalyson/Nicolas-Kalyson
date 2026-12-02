@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 450 158" role="img" aria-labelledby="title desc">
+  <title id="title">Qorvian Barbearia</title>
+  <desc id="desc">Agendamento para barbearias e salões. Next.js · TypeScript · PostgreSQL.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#121c31"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+  </defs>
+  <path d="M15 1h419l15 15v118l-15 15H16L1 134V15Z" fill="url(#background)" stroke="#334466"/>
+  <path d="M16 2h86M364 148h69" stroke="#b596ff" stroke-opacity=".65" stroke-width="2"/>
+  <g transform="translate(19 36)">
+    <rect x="0" y="0" width="64" height="62" rx="12" fill="#b596ff" fill-opacity=".07" stroke="#b596ff" stroke-opacity=".38"/>
+    <path d="M12 13h37v29H12z M12 21h37 M21 7v12m19-12v12m-16 12 4 4 8-8" transform="translate(2 4)" fill="none" stroke="#b596ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="101" y="30" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.1" fill="#b596ff">AGENDA WHITE-LABEL</text>
+  <text x="100" y="65" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6ff">Qorvian Barbearia</text>
+  <text x="101" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#c6d5ea">Agendamento para barbearias e salões</text>
+  <path d="M101 105h308" stroke="#293853"/>
+  <text x="101" y="128" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a6b8d4">Next.js · TypeScript · PostgreSQL</text>
+  <path d="M412 29h14v14m0-14-16 16" fill="none" stroke="#b596ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

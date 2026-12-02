@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="title description">
+  <title id="title">Nicolas Kalyson</title>
+  <desc id="description">Interface de inicialização em azul e violeta. Desenvolvimento full stack e produtos SaaS.</desc>
+  <defs>
+    <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#56e6ff"/>
+      <stop offset=".47" stop-color="#283b60"/>
+      <stop offset="1" stop-color="#b18cff"/>
+    </linearGradient>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0d172a"/>
+      <stop offset=".57" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#17132c"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#5579d9" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#5579d9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#81a3e8" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="body">
+      <path d="M30 2h941l27 27v301l-28 28H30L2 330V30Z"/>
+    </clipPath>
+    <style>
+      .mono { font-family: Consolas, 'Liberation Mono', monospace }
+      .sans { font-family: 'Segoe UI', Arial, sans-serif }
+      @media (prefers-reduced-motion: no-preference) {
+        .progress { transform-origin: 56px 307px; animation: load 1.35s cubic-bezier(.2,.68,.3,1) both }
+        .identity { animation: reveal .7s .28s both }
+        .sweep { transform-origin: 795px 166px; animation: scan 3s cubic-bezier(.35,.1,.35,1) both }
+      }
+      @keyframes load { from { transform: scaleX(.04) } to { transform: scaleX(1) } }
+      @keyframes reveal { from { opacity: .32; transform: translateY(5px) } to { opacity: 1; transform: translateY(0) } }
+      @keyframes scan { from { transform: rotate(-130deg) } to { transform: rotate(0) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#body)">
+    <path d="M0 0h1000v360H0Z" fill="url(#bg)"/>
+    <path d="M660 0h340v360H510Z" fill="url(#grid)"/>
+    <ellipse cx="798" cy="172" rx="232" ry="188" fill="url(#aura)"/>
+    <path d="M665 0 514 360M685 0 534 360M711 0 560 360" fill="none" stroke="#687bb2" stroke-opacity=".19"/>
+    <path d="M0 64h1000M0 273h1000" stroke="#34415d"/>
+    <path d="M57 65h267M56 273h76" stroke="#59e6ff" stroke-opacity=".64"/>
+    <path d="M879 273h68" stroke="#b596ff" stroke-opacity=".66"/>
+  </g>
+  <path d="M30 2h941l27 27v301l-28 28H30L2 330V30Z" fill="none" stroke="url(#frame)" stroke-width="2"/>
+
+  <path d="m57 33 7-7 7 7-7 7Z" fill="#59e6ff"/>
+  <text x="82" y="40" class="mono" font-size="20" letter-spacing="2.3" fill="#c4d3e9">PORTFÓLIO / GITHUB</text>
+  <g class="mono" font-size="17" letter-spacing="1.5" fill="#a6b8d4">
+    <circle cx="850" cy="34" r="4" fill="#62eac7"/>
+    <text x="864" y="40">ON-LINE</text>
+  </g>
+
+  <g class="identity">
+    <text x="53" y="170" class="sans" font-size="77" font-weight="750" letter-spacing="-3" fill="#f0f6ff">Nicolas Kalyson</text>
+    <text x="57" y="221" class="mono" font-size="24" letter-spacing="1" fill="#8ae9ff">FULL STACK <tspan fill="#657ba4">/</tspan> PRODUTOS SAAS</text>
+  </g>
+
+  <g fill="none">
+    <path d="M657 166h276m-138-98v196" stroke="#879cce" stroke-opacity=".28" stroke-dasharray="3 7"/>
+    <circle cx="795" cy="166" r="91" stroke="#6f91dc" stroke-opacity=".32" stroke-dasharray="2 8"/>
+    <circle cx="795" cy="166" r="74" stroke="#7fcaff" stroke-opacity=".4"/>
+    <circle cx="795" cy="166" r="57" stroke="#a98aff" stroke-opacity=".44"/>
+    <path class="sweep" d="M744 90a91 91 0 0 1 119 15m19 86a91 91 0 0 1-59 61" stroke="url(#frame)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M795 120l40 23v46l-40 23-40-23v-46Z" fill="#121e36" stroke="#79cfff" stroke-width="1.5"/>
+    <path d="m757 144 38 22 38-22m-38 22v44m0-90 0 26m-40 43 22-13m58 13-22-13" stroke="#96a9ff" stroke-opacity=".73" stroke-width="1.2"/>
+    <path d="m795 145 19 10.5v21L795 187l-19-10.5v-21Z" fill="#4151a1" stroke="#b8d9ff"/>
+    <circle cx="795" cy="166" r="4" fill="#c4f4ff"/>
+    <circle cx="721" cy="166" r="3" fill="#59e6ff"/>
+    <circle cx="869" cy="166" r="3" fill="#b596ff"/>
+  </g>
+
+  <rect x="56" y="305" width="340" height="5" rx="2.5" fill="#25334f"/>
+  <rect class="progress" x="56" y="305" width="340" height="5" rx="2.5" fill="url(#frame)"/>
+  <text x="416" y="314" class="mono" font-size="18" letter-spacing="1.4" fill="#a6b8d4">SISTEMA INICIALIZADO</text>
+  <path d="M888 307h15m7 0h15m7 0h15" stroke="#b596ff" stroke-width="2"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" role="img" aria-labelledby="title">
+  <title id="title">Nicolas Kalyson, desenvolvimento full stack</title>
+  <defs>
+    <linearGradient id="line">
+      <stop stop-color="#59e6ff" stop-opacity=".24"/>
+      <stop offset=".53" stop-color="#59e6ff"/>
+      <stop offset="1" stop-color="#b596ff" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 1h960l19 19v49l-20 20H21L1 69V20Z" fill="#0b1120" stroke="#31405e"/>
+  <path d="M43 45h182l15-12h65m389 24h65l15-12h183" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+  <circle cx="43" cy="45" r="3" fill="#59e6ff"/>
+  <circle cx="957" cy="45" r="3" fill="#b596ff"/>
+  <text x="500" y="53" text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" letter-spacing="3" fill="#dce8fa">NICOLAS KALYSON</text>
+</svg>
